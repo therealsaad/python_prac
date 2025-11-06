@@ -1,0 +1,18 @@
+
+print("poo")
+print("pookie")
+print("labubu")
+print("budddu")
+print("chashmish")
+print("battery")
+print("failure")
+print("infinite loss of time ")
+print("to do great")
+print("therealsaad")
+print("cozy")
+print("lygophile")
+print("demure")
+print("technophile")
+print("selenophile")
+print("scropian")
+

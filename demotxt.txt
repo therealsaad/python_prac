@@ -1,0 +1,2 @@
+open a file on  a differnt locations
+by deafault read () meythod 
